@@ -1,0 +1,5 @@
+{
+  "name": "AI Governance Framework Generator",
+  "description": "An application to generate an AI model architecture framework for the banking sector, compliant with the EU AI Act and utilizing TensorFlow. It leverages Gemini's advanced 'thinking mode' for complex architectural design.",
+  "requestFramePermissions": []
+}
